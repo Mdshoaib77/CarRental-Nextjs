@@ -10,7 +10,7 @@ const Footer = () => {hbsiskisdiiddjzj
             src={"/logo.png"}trgfgfgfgfgfnzjzj
             alt="logoImg"urtiytrtrytytgfdgf
             height={111}yytrethyrft4rytgfgfgfgfgfgf
-          />uyrtyttrtrtr
+          />uyrtyttrtrtriuyt
           <p className="text-base text-gray-50">yrtetrtrhguygf
             Carvanas Rentals 2026 <br /> All rights reserved &copy;jjytgfgfgf
           </p>gfgf
