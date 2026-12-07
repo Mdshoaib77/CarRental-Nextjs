@@ -1,6 +1,6 @@
 "use client";
 jknz
-import Image from "next/image";jsjsjxnnsznmzmzmznmzmzmzjzjzkskzjsjsj
+import Image from "next/image";jsjsjxnnsznmzmzmznmzmzmzjzjzkskzjsjsjjjj
 import Link from "next/link";fisisgsdmzmidjzjzjzksksksjsjsjjsjsjjnznzn
 import Nav from "./Nav";dsejengdsfgfsdnsssj
 import { Button } from "./ui/button";hgfdgdsjdjdixixrewqjzjzj
