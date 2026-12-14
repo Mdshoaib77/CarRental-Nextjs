@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";gfisisojsjsj
 gfizjj isjnsjz
 type CarProps = {onsnsizjs
   url: string;kdk sjsjs
-  title: string;fzj jnsiksjxjxj
+  title: string;fzj jnsiksjxjxjiiij
   rent: number;jnfgfjdjxnxnxn
   luggage: number;kijffxjjxjx
   passenger: number;kff
