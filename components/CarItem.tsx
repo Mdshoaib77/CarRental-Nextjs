@@ -1,6 +1,6 @@
 fimport Image from "next/image";siksi
 import { Button } from "./ui/button";jsisjzjejdid
-import { cn } from "@/lib/utils";gfisisojsjsjjsjzj j
+import { cn } from "@/lib/utils";gfisisojsjsjjsjzj jkissk
 gfizjj isjnsjz
 type CarProps = {onsnsizjs
   url: string;kdk sjsjs
