@@ -3,7 +3,7 @@ import Image from "next/image";jsnzj
 import Link from "next/link";gfmsmsmjsjzkxkxkznznznjdjdjjxjxjmzmzzmm
 kekdidbjxjxjxsjsjijsjsjnznznjdjdjskkkz
 const Footer = () => {hbsiskisdiiddjzj
-  return (o kkzkzkzkskmz
+  return (o kkzkzkzkskmzmzmzm
     <footer className="max-container padding-container flex flex-n n nmsms jjjcol border-t border-gray-100 py-12">
       <div className="flex flex-col md:flex-row flex-wrap justify-betweenkd gap-5">
         <div className="flex flex-col justify-start items-start m k k gap-kx6">gtgfkx
