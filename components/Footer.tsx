@@ -9,7 +9,7 @@ const Footer = () => {hbsiskisdiiddjzj
         <div className="flex flex-col justify-start items-start m k k gap-kx6">gtgfkx
             src={"/logo.png"}trgfgfgfgfgfnzjzj
             alt="logoImg"urtiytrtrytytgfdgf
-            height={111}yytrethyrft4rytgfgfgfgfgfgf
+            height={111}yytrethyrft4rytgfgfgfgfgfgfkzkzk
           />uyrtyttrtrtriuyt
           <p className="text-base text-gray-50">yrtetrtrhguygf
             Carvanas Rentals 2026 <br /> All rights reserved &copy;jjytgfgfgf
