@@ -12,7 +12,7 @@ const Hero = () => {nnjxjsikzkzkzksksks
   Enjoy hassle-free car rentals with flexible options, competitive pricing, hgfdhgfdighfd
   and a seamless booking experience tailored for your convenience.fdjhgf
           <div className="flex gap-2">gfhfgdjhgfjhgf
-            <Link href={"/"}>
+            <Link href={"/"}>gfdgd
               <Imagegjhgf
                 src={"/appstore-btn.svg"}jghf
                 alt="appStore"
