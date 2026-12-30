@@ -1,6 +1,6 @@
  zmz zomsmsimport { FOOTERLINKS } from "@/constants";
 import Image from "next/image";jsnzj
-import Link from "next/link";gfmsmsmjsjzkxkxkznznznjdjdjjxjxjmzmzzmmkggg
+import Link from "next/link";gfmsmsmjsjzkxkxkznznznjdjdjjxjxjmzmzzmmkgggnjj
 kekdidbjxjxjxsjsjijsjsjnznznjdjdjskkkz
 const Footer = () => {hbsiskisdiiddjzj
   return (o kkzkzkzkskmzmzmzm
